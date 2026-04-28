@@ -1,0 +1,6 @@
+Final Scores
+i : 40
+o : 132
+p : 9
+n : 88
+u : 24
